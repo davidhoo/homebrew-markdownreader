@@ -1,6 +1,6 @@
 cask "markdownreader" do
-  version "2.4.13"
-  sha256 "284135fb1e03a450cd90519fd0eae5d4cf6215d7ce49a817f56a58b30e02fe30"
+  version "2.4.14"
+  sha256 "d077e4b9e5d996397937937d46ac523c1db62ddca5a169a6f3b0c027e410f5b8"
 
   url "https://github.com/davidhoo/MarkdownReader/releases/download/v#{version}/MarkdownReader.dmg",
       verified: "github.com/davidhoo/MarkdownReader/"
